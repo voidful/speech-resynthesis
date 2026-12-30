@@ -15,6 +15,8 @@ using subjective human evaluation. Lastly, we demonstrate how these representati
 speech codec. Using the obtained representations, we can get to a rate of 365 bits per second while providing better
 speech quality than the baseline methods.
 
+Trace one short example through [manifest creation](create_manifest.py), the [dataset reader](dataset.py) and [inference](inference.py). Compare the utterance ID and duration at each step before resynthesizing the full set. [Examples](examples) · [Configurations](configs) · [Requirements](requirements.txt)
+
 ## Quick Links
 
 - [Samples](https://speechbot.github.io/resynthesis/index.html)
